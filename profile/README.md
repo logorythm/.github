@@ -21,7 +21,7 @@
 
 <br />
 
-<img width="1200" height="630" alt="Expensive architecture usually starts small." src="banner.png" />
+<img width="1200" height="630" alt="Logorythm: Architecture Intelligence for Engineering Teams" src="banner.png" />
 
 ## What we build
 
