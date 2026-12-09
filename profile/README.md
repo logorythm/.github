@@ -4,7 +4,7 @@
 
 <h1>Logorythm</h1>
 
-<h3>See your real architecture evolving.</h3>
+<h3>Expensive architecture usually starts small.</h3>
 
 <br />
 
@@ -12,24 +12,22 @@
 
 <br />
 
-<img alt="Static analysis only" src="https://img.shields.io/badge/Static%20analysis-only-0ea5e9?style=for-the-badge&labelColor=0f172a" />
-<img alt="NO Tracing" src="https://img.shields.io/badge/NO-Tracing-334155?style=for-the-badge&labelColor=0f172a" />
-<img alt="NO Setup" src="https://img.shields.io/badge/NO-Setup-334155?style=for-the-badge&labelColor=0f172a" />
-<img alt="NO Instrumentation" src="https://img.shields.io/badge/NO-Instrumentation-334155?style=for-the-badge&labelColor=0f172a" />
+<img alt="Static analysis only" src="https://img.shields.io/badge/Static%20analysis-only-3f3f46?style=for-the-badge&labelColor=0c0c0e" />
+<img alt="NO Tracing" src="https://img.shields.io/badge/NO-Tracing-3f3f46?style=for-the-badge&labelColor=0c0c0e" />
+<img alt="NO Setup" src="https://img.shields.io/badge/NO-Setup-3f3f46?style=for-the-badge&labelColor=0c0c0e" />
+<img alt="NO Instrumentation" src="https://img.shields.io/badge/NO-Instrumentation-3f3f46?style=for-the-badge&labelColor=0c0c0e" />
 
 </div>
 
 <br />
 
-<img width="1200" height="630" alt="Logorythm: Architecture Intelligence for Engineering Teams" src="https://github.com/user-attachments/assets/f6fd6b1f-de1f-41af-adb6-93cb23cd5070" />
+<img width="1200" height="630" alt="Expensive architecture usually starts small." src="banner.png" />
 
 ## What we build
 
-Logorythm is architecture intelligence for engineering teams, from static analysis: a service map from your code.
+It gets expensive to find architecture costs too late. Poorly defined boundaries, bounded contexts that do not hold, unwanted coupling. That complexity often shows up only once it is already costly to pay for. Then comes the fear of change.
 
-We turn your repositories into a service map. Insights make Conway's Law visible: where team boundaries and the real architecture diverge, where coupling becomes a bottleneck, and how the system evolves as the team ships.
-
-Stop hunting callers in code and logs manually.
+Logorythm is architecture intelligence for engineering teams. A service map from your code. See the hidden costs of software.
 
 ## How it works
 
@@ -54,11 +52,12 @@ That is how teams watch architecture evolve: not vanity dashboards, but whether 
 
 | Pain today | With Logorythm |
 | --- | --- |
-| Hunting callers across repos and logs | A service map from your code |
-| Architecture that lives in people's heads | A service map the whole team can open |
-| Microservices that still behave like a monolith | Clustering and coupling called out early |
-| Org chart vs real service boundaries | Conway patterns made visible |
-| Runtime tracing and agents in production | Static analysis only |
+| Engineering time burned reconstructing how systems communicate | A service map from your code |
+| Coupling and failure points found only after dependents are hit | Hubs and blast radius on the graph |
+| Diagrams that age on the next commit | A map regenerated each scan |
+| Macro knowledge of communications in a few people's heads | A map the whole team can open |
+| Distributed monoliths spotted only when they are already expensive | Clustering and coupling called out as the pattern forms |
+| Team communication and system shape diverge, so ownership stays unclear | Conway patterns made visible |
 
 ## Trust
 
@@ -79,5 +78,3 @@ That is how teams watch architecture evolve: not vanity dashboards, but whether 
   &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@Logorythm">YouTube</a>
 </p>
-
-<!-- END: paste into GitHub profile/README.md -->
